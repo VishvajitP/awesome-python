@@ -14,6 +14,9 @@
 """
 
 
+import utils.http_session
+import utils.transport
+import utils.session
 def main():
     # First, we load the current README into memory as an array of lines
     with open('README.md', 'r') as read_me_file:
